@@ -1,6 +1,6 @@
 ## 📌 Overview
 
-This repository contains our Capstone Project, developed as part of our academic or professional coursework. The project focuses on [briefly describe the main goal, e.g., "a web application for X using modern full-stack technologies"].
+This repository contains our Capstone Project, created as an academic requirement. The project centers on a web-based management system for the rural health unit of Barangay Calumpang in General Santos City.
 
 🔗 GitHub Repository: https://github.com/OXWiz666/capstone
 
@@ -30,7 +30,7 @@ Vite (Frontend build tool)
 ├── 📂 app/            # Laravel backend (Models, Controllers)  
 ├── 📂 resources/  
 │   ├── 📂 js/         # React components (Inertia JS)  
-│   └── 📂 views/      # Blade templates (if used)  
+│   └── 📂 views/      # Blade templates
 ├── 📂 public/         # Compiled assets  
 ├── 📂 routes/         # Laravel routes (web.php, api.php)  
 ├── 📂 config/         # Laravel configurations  
@@ -97,5 +97,5 @@ php artisan serve  # For Laravel backend
 [React](https://react.dev/learn)
 
 🙏 Acknowledgments
-Special thanks to our mentors & advisors.
+Special thanks to Kevin Jumawak.
 Built with Laravel, Inertia JS, and React for a modern full-stack experience.
