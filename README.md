@@ -96,6 +96,5 @@ php artisan serve  # For Laravel backend
 [Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite)
 [React](https://react.dev/learn)
 
-🙏 Acknowledgments
 Special thanks to Kevin Jumawak.
 Built with Laravel, Inertia JS, and React for a modern full-stack experience.
