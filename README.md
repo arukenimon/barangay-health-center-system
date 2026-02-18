@@ -1,46 +1,113 @@
 ## 📌 Overview
 
-This repository contains our Capstone Project, developed as part of our academic or professional coursework. The project focuses on [briefly describe the main goal, e.g., "a web application for X using modern full-stack technologies"].
+This repository contains our Capstone Project: **Barangay Calumpang Health Center Management System** - a comprehensive digital healthcare platform designed to modernize and streamline health services at the barangay (community) level in the Philippines.
+
+The system digitizes essential healthcare operations including patient management, appointment scheduling, medical records, prescription tracking, vaccine administration, inventory management, and health program coordination. Built with modern full-stack technologies, it aims to improve healthcare accessibility and service delivery for barangay residents.
 
 🔗 GitHub Repository: https://github.com/OXWiz666/capstone
 
-## 🚀 Features
+## 🚀 Key Features
 
-Modern UI: Built with React JS, Tailwind CSS, and Bootstrap CSS for a responsive and clean design.
-Full-Stack Integration: Uses Laravel (PHP) for backend logic and Inertia JS for seamless frontend-backend communication.
+### 📋 Patient Management
+- Comprehensive patient registration and medical records
+- Medical history tracking with attachment support
+- Patient queue management system
+- Emergency contact information
 
-🛠️ Technologies Used
+### 📅 Appointment System
+- Online appointment scheduling
+- Automated email confirmations and status updates
+- Doctor availability management
+- Service type and schedule coordination
 
-Frontend
-React JS (Component-based UI)
-Tailwind CSS (Utility-first CSS framework)
-Bootstrap CSS (Additional styling components)
+### 💊 Medical Services
+- Electronic prescription management
+- Medicine inventory tracking with stock movements
+- Vaccine record and schedule management
+- Medical certificate generation
 
-Backend
-Laravel (PHP framework for backend logic)
-Inertia JS (Bridges React & Laravel for SPAs)
+### 👨‍⚕️ Doctor & Staff Management
+- Doctor profiles with specialties and departments
+- Doctor availability and status tracking
+- Role-based access control
+- Activity logging and audit trails
 
-Other Tools
-Git (Version control)
-Composer (PHP dependency management)
-Vite (Frontend build tool)
+### 📦 Inventory Management
+- Medical supply and medicine stock tracking
+- Stock movement monitoring
+- Category-based inventory organization
+- Low stock alerts and reporting
 
-## PROJECT STRUCTURE
+### 🏥 Health Programs
+- Community health program management
+- Program registration and participant tracking
+- Session scheduling and attendance
+- Program type categorization
+
+### 🔐 Security Features
+- Password history tracking
+- Security question verification
+- Email verification system
+- Activity logs for audit compliance
+
+### 📊 Communication & Reporting
+- Email notifications for appointments and programs
+- Contact form for inquiries
+- Inventory summary reports (Excel export)
+- Real-time notifications system
+
+## 🛠️ Technologies Used
+
+### Frontend
+- **React JS** - Component-based UI
+- **Inertia.js** - SPA without building an API
+- **Tailwind CSS** - Utility-first styling
+- **Bootstrap CSS** - Additional UI components
+- **Livewire** - Real-time UI components
+
+### Backend
+- **Laravel 11** - PHP framework
+- **MySQL/MariaDB** - Database management
+- **Laravel Sanctum** - API authentication
+- **Laravel Queue** - Background job processing
+- **Laravel Reverb** - WebSocket server
+
+### Additional Tools
+- **Maatwebsite Excel** - Excel import/export
+- **Yajra Address** - Philippine address system
+- **PHPMailer** - Email functionality
+- **Pusher** - Real-time events
+- **Vite** - Frontend build tool
+
+## 🏗️ Project Structure
+
+```
 📦 capstone  
-├── 📂 app/            # Laravel backend (Models, Controllers)  
+├── 📂 app/
+│   ├── 📂 Http/Controllers/    # API & Web controllers
+│   ├── 📂 Models/              # Eloquent models (Patient, Appointment, etc.)
+│   ├── 📂 Mail/                # Email templates & notifications
+│   ├── 📂 Livewire/            # Real-time components
+│   ├── 📂 Services/            # Business logic services
+│   └── 📂 Exports/             # Excel export handlers
 ├── 📂 resources/  
-│   ├── 📂 js/         # React components (Inertia JS)  
-│   └── 📂 views/      # Blade templates (if used)  
-├── 📂 public/         # Compiled assets  
-├── 📂 routes/         # Laravel routes (web.php, api.php)  
-├── 📂 config/         # Laravel configurations  
-├── 📂 database/       # Migrations & Seeders  
-├── 📂 node_modules/   # Frontend dependencies  
-├── 📜 vite.config.js  # Vite configuration  
-├── 📜 package.json    # Frontend dependencies  
-├── 📜 composer.json   # PHP dependencies  
-├── 📜 README.md       # Project overview  
-└── 📜 LICENSE         # License file  
+│   ├── 📂 js/                  # React components (Inertia JS)  
+│   ├── 📂 views/               # Blade templates
+│   └── 📂 css/                 # Stylesheets
+├── 📂 database/
+│   ├── 📂 migrations/          # Database schema
+│   └── 📂 seeders/             # Sample data
+├── 📂 routes/
+│   ├── web.php                 # Web routes
+│   ├── api.php                 # API routes  
+│   └── auth.php                # Authentication routes
+├── 📂 config/                  # Laravel configurations  
+├── 📂 public/                  # Compiled assets & uploads
+├── 📜 vite.config.js           # Vite configuration  
+├── 📜 package.json             # Frontend dependencies  
+├── 📜 composer.json            # PHP dependencies  
+└── 📜 README.md                # Project documentation
+```  
 
 
 ## 🚀 Getting Started
